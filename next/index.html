@@ -1,7 +1,24 @@
 <!doctype html>
 <html lang="th">
+<head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=../app/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)">
+<meta name="youtube-key" content="AIzaSyBnn-NlViW3BDqnhaYUqFKt3wN2Oa5KjCA">
 <title>MyTube</title>
-<p><a href="../app/">เปิด MyTube</a></p>
+<!-- The number is for browsers that keep an icon for as long as its address stays the same. -->
+<link rel="icon" href="./icon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-180.png?v=2">
+<link rel="manifest" href="./app.webmanifest">
+<!-- The first picture is in here, so that it is there before the script. splash.ts lets it go. -->
+<style>#splash,#splash:before{z-index:99;position:fixed;inset:0}#splash:before{content:"";background:#000}#splash{animation:0s 8s forwards gone}#splash svg{z-index:100;width:7.25rem;height:7.25rem;margin:auto;animation:.75s cubic-bezier(.4,0,.2,1) both grow;position:absolute;inset:0}#splash path{transform-origin:54px 54px;animation:.75s ease-out both appear}#splash.leaving{pointer-events:none}#splash.leaving:before{opacity:0;transition:opacity .75s}#splash.leaving svg{transition:transform .55s cubic-bezier(.4,0,.2,1),opacity .4s;animation:none}[data-splash] .brand img{visibility:hidden}@keyframes grow{0%{transform:scale(0)}73%{transform:scale(1.12)}}@keyframes appear{0%,45%{opacity:0;transform:scale(.3)}85%{opacity:1;transform:scale(1.15)}}@keyframes gone{to{visibility:hidden}}@media (prefers-reduced-motion:reduce){#splash :is(svg,path){animation:none}}</style>
+  <script type="module" crossorigin src="./assets/index-DWBtmRPQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-N_xHzy1Y.css">
+</head>
+<body>
+<div id="splash" aria-hidden="true"><svg viewBox="0 0 108 108"><circle cx="54" cy="54" r="50" fill="#e1002d"/><path d="M41 32c0-3 3-5 6-3l34 22c3 2 3 4 0 6L47 79c-3 2-6 0-6-3z" fill="#fff"/></svg></div>
+<div id="root"></div>
+</body>
 </html>
